@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Noob RSK | Gaming Channel</title>
+  <meta name="description" content="Noob RSK — Free Fire gaming channel: live streams, custom rooms, gameplay highlights, challenges and tips. Subscribe for daily content." />
+  <link rel="canonical" href="https://kundugamingff-byte.github.io/noobrsk-web/" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Open Graph & Twitter card -->
+  <meta property="og:site_name" content="Noob RSK" />
+  <meta property="og:title" content="Noob RSK | Free Fire Gaming Channel" />
+  <meta property="og:description" content="Live streams, custom rooms, gameplay highlights, challenges and tips." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root{
+      --bg:#0f172a;
+      --card:#020617;
+      --accent:#ff6a00;
+      --accent-strong:#ff0000;
+      --text:#ffffff;
+      --radius:10px;
+      --container-max:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.4;
+    }
+
+    /* Skip link (visible when focused) */
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .skip-link:focus {
+      left: 10px;
+      top: 10px;
+      width: auto;
+      height: auto;
+      background:#fff;
+      color:#000;
+      padding:8px 12px;
+      z-index:1000;
+      border-radius:6px;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--accent-strong), var(--accent));
+      padding: 24px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: clamp(20px, 4vw, 36px);
+      letter-spacing: .4px;
+    }
+    header p { margin:6px 0 0; opacity:.95 }
+
+    nav {
+      background: var(--card);
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight:700;
+      display:inline-block;
+      padding:6px 8px;
+      border-radius:6px;
+    }
+    nav a:hover, nav a:focus { color: var(--accent); outline:none; text-decoration:underline; }
+
+    .container {
+      padding: 32px 18px;
+      max-width: var(--container-max);
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: var(--accent);
+    }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 14px;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 18px rgba(0,0,0,.45);
+      text-align: center;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      min-height: 200px;
+    }
+
+    /* modern aspect-ratio for responsive embeds */
+    .video-wrapper{
+      width:100%;
+      border-radius:8px;
+      overflow:hidden;
+      background:#000;
+      aspect-ratio:16/9;
+    }
+    .video-wrapper iframe{
+      width:100%;
+      height:100%;
+      border:0;
+      display:block;
+    }
+
+    .btn {
+      display:inline-block;
+      margin-top:auto;
+      padding:10px 16px;
+      background:var(--accent-strong);
+      color: white;
+      border-radius:6px;
+      text-decoration:none;
+      font-weight:700;
+    }
+    .btn:hover, .btn:focus { background:var(--accent); outline:none; }
+
+    footer {
+      background: var(--card);
+      text-align:center;
+      padding:18px;
+      margin-top:32px;
+      font-size:14px;
+    }
+
+    /* Accessibility / focus */
+    a:focus { outline: 3px solid rgba(255,106,0,.25); outline-offset:3px; border-radius:6px; }
+
+    /* Reduced motion preference */
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; animation: none !important; }
+    }
+
+    /* Mobile tweaks */
+    @media (max-width:480px){
+      .container{padding:20px 12px}
+      nav a{margin:0 8px}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header role="banner" aria-label="Noob RSK header">
+    <h1>NOOB RSK 🔥</h1>
+    <p>Free Fire Gaming Channel</p>
+  </header>
+
+  <nav role="navigation" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#videos">Videos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="main">
+    <section id="about" class="container" aria-labelledby="about-heading">
+      <h2 id="about-heading">About the Channel</h2>
+      <p><strong>Welcome to Noob RSK 🔥</strong><br>
+      Here you will get daily live streams, custom rooms, gameplay highlights, challenges and fun moments!</p>
+
+      <p><strong>🎮 Games I Play:</strong><br>
+      Free Fire — Action &amp; Adventure games</p>
+
+      <p><strong>📌 Channel Info:</strong><br>
+      Channel Name: Noob RSK<br>
+      Game: Free Fire 🔥<br>
+      Device: Poco F6 ☠️<br>
+      Contact: Only comments 😜</p>
+
+      <p><strong>⚡ What You Will Find Here:</strong></p>
+      <ul>
+        <li>Live Custom Rooms</li>
+        <li>Intense Gameplay</li>
+        <li>1v1 Challenges</li>
+        <li>Tips &amp; Tricks</li>
+        <li>Funny Moments</li>
+        <li>High Quality Gaming Content</li>
+      </ul>
+
+      <p><strong>🌟 Goal:</strong><br>
+      Entertain, improve and build a strong gaming community.</p>
+
+      <p><strong>💬 Join the Noob RSK Family!</strong><br>
+      Subscribe, Like &amp; Share ❤️🔥</p>
+    </section>
+
+    <section id="videos" class="container" aria-labelledby="videos-heading">
+      <h2 id="videos-heading">Latest Videos</h2>
+
+      <div class="videos">
+        <article class="card" aria-labelledby="v1">
+          <div class="video-wrapper">
+            <iframe
+              title="Free Fire Shorts — Noob RSK"
+              src="https://www.youtube.com/embed/8GBf9oa0WOE"
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; autoplay"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <h3 id="v1">Free Fire Shorts</h3>
+          <a class="btn" href="https://youtube.com/shorts/8GBf9oa0WOE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="card" aria-labelledby="v2">
+          <div class="video-wrapper">
+            <iframe
+              title="Gameplay Highlights — Noob RSK"
+              src="https://www.youtube.com/embed/SY9m48MQ46w"
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; autoplay"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <h3 id="v2">Gameplay Highlights</h3>
+          <a class="btn" href="https://youtube.com/shorts/SY9m48MQ46w" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="card" aria-labelledby="v3">
+          <div class="video-wrapper">
+            <iframe
+              title="Free Fire Action — Noob RSK"
+              src="https://www.youtube.com/embed/1OlPAMvzO6M"
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; autoplay"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <h3 id="v3">Free Fire Action</h3>
+          <a class="btn" href="https://youtube.com/shorts/1OlPAMvzO6M" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p style="text-align:center;">📧 Email: <a href="mailto:kundufatik64@gmail.com" style="color:var(--text); text-decoration:underline;">kundufatik64@gmail.com</a></p>
+      <div style="text-align:center;">
+        <a class="btn" href="mailto:kundufatik64@gmail.com?subject=Contact%20from%20Noob%20RSK%20Website">Send Email</a>
+        <br><br>
+        <a class="btn" href="https://www.youtube.com/@noobrsk" target="_blank" rel="noopener noreferrer">Visit YouTube Channel</a>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    © 2025 Noob RSK | Gaming Website
+  </footer>
+
+  <!-- Structured data: Organization + Website + VideoObjects for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Noob RSK",
+        "url": "https://kundugamingff-byte.github.io/noobrsk-web/",
+        "sameAs": [
+          "https://www.youtube.com/@noobrsk"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Noob RSK",
+        "url": "https://kundugamingff-byte.github.io/noobrsk-web/"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Free Fire Shorts",
+        "description": "Free Fire Shorts — Noob RSK",
+        "thumbnailUrl": "https://img.youtube.com/vi/8GBf9oa0WOE/hqdefault.jpg",
+        "uploadDate": "2025-01-01",
+        "contentUrl": "https://www.youtube.com/watch?v=8GBf9oa0WOE",
+        "embedUrl": "https://www.youtube.com/embed/8GBf9oa0WOE"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Gameplay Highlights",
+        "description": "Gameplay Highlights — Noob RSK",
+        "thumbnailUrl": "https://img.youtube.com/vi/SY9m48MQ46w/hqdefault.jpg",
+        "uploadDate": "2025-01-01",
+        "contentUrl": "https://www.youtube.com/watch?v=SY9m48MQ46w",
+        "embedUrl": "https://www.youtube.com/embed/SY9m48MQ46w"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Free Fire Action",
+        "description": "Free Fire Action — Noob RSK",
+        "thumbnailUrl": "https://img.youtube.com/vi/1OlPAMvzO6M/hqdefault.jpg",
+        "uploadDate": "2025-01-01",
+        "contentUrl": "https://www.youtube.com/watch?v=1OlPAMvzO6M",
+        "embedUrl": "https://www.youtube.com/embed/1OlPAMvzO6M"
+      }
+    ]
+  }
+  </script>
+</body>
+</html>
